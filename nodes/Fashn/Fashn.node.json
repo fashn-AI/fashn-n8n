@@ -1,7 +1,8 @@
 {
-	"node": "n8n-nodes-base.Fashn",
-	"nodeVersion": "1.0",
+	"node": "n8n-nodes-fashn.fashn",
+	"nodeVersion": "1.1",
 	"codexVersion": "1.0",
+	"categories": ["Marketing & Content"],
 	"resources": {
 		"credentialDocumentation": [
 			{
@@ -10,7 +11,7 @@
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.fashn.ai/"
+				"url": "https://github.com/fashn-AI/fashn-n8n#readme"
 			}
 		]
 	}
